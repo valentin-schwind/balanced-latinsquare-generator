@@ -58,6 +58,35 @@ html[data-bs-theme="dark"],
     --bs-btn-active-border-color: #6ea8fe;
 }
 
+/* Bootstrap's text-* utilities keep their light-theme colours in dark mode; lift them to WCAG AA. */
+[data-bs-theme="dark"] .text-danger { color: #f1aeb5 !important; }
+[data-bs-theme="dark"] .text-primary { color: #6ea8fe !important; }
+[data-bs-theme="dark"] .text-success { color: #75b798 !important; }
+[data-bs-theme="dark"] .text-secondary { color: #94a3b8 !important; }
+[data-bs-theme="dark"] .text-dark { color: #e2e8f0 !important; }
+
+[data-bs-theme="dark"] .btn-outline-danger {
+    --bs-btn-color: #f1aeb5;
+    --bs-btn-border-color: #ea868f;
+    --bs-btn-hover-color: #0f172a;
+    --bs-btn-hover-bg: #f1aeb5;
+    --bs-btn-hover-border-color: #f1aeb5;
+    --bs-btn-active-color: #0f172a;
+    --bs-btn-active-bg: #f1aeb5;
+    --bs-btn-active-border-color: #f1aeb5;
+}
+
+[data-bs-theme="dark"] .btn-outline-success {
+    --bs-btn-color: #75b798;
+    --bs-btn-border-color: #75b798;
+    --bs-btn-hover-color: #0f172a;
+    --bs-btn-hover-bg: #75b798;
+    --bs-btn-hover-border-color: #75b798;
+    --bs-btn-active-color: #0f172a;
+    --bs-btn-active-bg: #75b798;
+    --bs-btn-active-border-color: #75b798;
+}
+
 /* Logo pair: light lettering variant only in the dark theme (print forces the light theme). */
 html:not([data-bs-theme="dark"]) .toolkit-logo-dark { display: none !important; }
 [data-bs-theme="dark"] .toolkit-logo-light { display: none !important; }
@@ -66,6 +95,7 @@ html:not([data-bs-theme="dark"]) .toolkit-logo-dark { display: none !important; 
 .table > :not(:first-child) { border-top: 2px solid currentcolor; }
 :where([data-bs-theme="light"]) .table { --bs-table-color: #212529; }
 :where([data-bs-theme="light"]) .form-control, :where([data-bs-theme="light"]) .form-select { border-color: #ced4da; }
+:where([data-bs-theme="light"]) .accordion { --bs-accordion-color: currentcolor; }
 
 html[data-bs-theme="dark"],
 [data-bs-theme="dark"] body {
